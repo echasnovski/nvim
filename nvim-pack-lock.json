@@ -17,7 +17,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "b8a0af521530f8ee68c738657429eab59de6a2ae",
+      "rev": "39334e0f4dec24ef159945067e222318392a65c5",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "neoterm": {
@@ -25,11 +25,11 @@
       "src": "https://github.com/kassio/neoterm"
     },
     "nvim-lspconfig": {
-      "rev": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
+      "rev": "76f4cafc49677a34dc8ad8142b773d78ab4a041e",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+      "rev": "ff9ed1238a7ddc18bdce65b5ef94e62b441fb5f1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -41,7 +41,7 @@
       "src": "https://github.com/tpope/vim-dispatch"
     },
     "vim-test": {
-      "rev": "ad6e74cfac81158042014fe31d155df0b70e571a",
+      "rev": "417e78dfcac0f47b5cd2525cfaa5eb37eaf8b238",
       "src": "https://github.com/vim-test/vim-test"
     }
   }
