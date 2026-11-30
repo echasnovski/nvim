@@ -1,6 +1,9 @@
 local add = vim.pack.add
 local now_if_args, later, on_filetype = Config.now_if_args, Config.later, Config.on_filetype
 
+-- Undo-tree ==================================================================
+later(function() vim.cmd('packadd nvim.undotree') end)
+
 -- Tree-sitter ================================================================
 now_if_args(function()
   local ts_update = function() vim.cmd('TSUpdate') end
